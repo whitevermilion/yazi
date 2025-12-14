@@ -1,0 +1,46 @@
+# Nord 主题 for Yazi
+# 配色参考：https://www.nordtheme.com/
+
+[mgr]
+cwd                = { fg = "#d8dee9" }
+hovered            = { fg = "#434c5e", bg = "#3b4252" }
+selected           = { fg = "#eceff4", bg = "#5e81ac" }
+selected_hovered   = { fg = "#eceff4", bg = "#81a1c1" }
+active             = { fg = "#88c0d0" }
+border             = { fg = "#2e3440" }
+tabs               = { fg = "#d8dee9", bg = "#4c566a" }
+tabs_normal        = { fg = "#d8dee9", bg = "#4c566a" }
+tabs_active        = { fg = "#eceff4", bg = "#3b4252" }
+tabs_border        = { fg = "#3b4252" }
+
+[status]
+normal             = { fg = "#eceff4", bg = "#2e3440" }
+error              = { fg = "#bf616a", bg = "#2e3440" }
+warn               = { fg = "#ebcb8b", bg = "#2e3440" }
+info               = { fg = "#88c0d0", bg = "#2e3440" }
+progress_bar       = { fg = "#5e81ac", bg = "#4c566a" }
+
+[input]
+border             = { fg = "#81a1c1" }
+title              = { fg = "#d8dee9", bg = "#3b4252" }
+value              = { fg = "#eceff4", bg = "#2e3440" }
+selected           = { fg = "#88c0d0", bg = "#4c566a" }
+
+[selection]
+normal             = { fg = "#3b4252" }
+hovered            = { fg = "#434c5e" }
+border             = { fg = "#4c566a" }
+
+[tasks]
+border             = { fg = "#3b4252" }
+title              = { fg = "#d8dee9", bg = "#3b4252" }
+hovered            = { fg = "#4c566a" }
+
+[preview]
+border             = { fg = "#3b4252" }
+hovered            = { fg = "#4c566a" }
+
+[completion]
+normal             = { fg = "#d8dee9", bg = "#4c566a" }
+selected           = { fg = "#eceff4", bg = "#5e81ac" }
+hovered            = { fg = "#eceff4", bg = "#434c5e" }

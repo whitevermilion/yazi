@@ -1,0 +1,46 @@
+# Nord 主题 for Yazi
+# 配色参考：https://www.nordtheme.com/
+
+[manager]
+cwd                = "#d8dee9"  # 当前目录（浅灰蓝）
+hovered            = "#434c5e"  # 悬停项（深灰蓝）
+selected           = "#5e81ac"  # 选中项（蓝色）
+selected_hovered   = "#81a1c1"  # 悬停在选中项（浅蓝）
+active             = "#88c0d0"  # 活动项（青色）
+border             = "#2e3440"  # 边框（深蓝黑）
+tabs               = "#4c566a"  # 标签页背景（灰色）
+tabs_normal        = "#d8dee9"  # 普通标签页文字（浅灰蓝）
+tabs_active        = "#eceff4"  # 活动标签页文字（白色）
+tabs_border        = "#3b4252"  # 标签页边框（中灰蓝）
+
+[status]
+normal             = "#eceff4"  # 正常状态（白色）
+error              = "#bf616a"  # 错误（红色）
+warn               = "#ebcb8b"  # 警告（黄色）
+info               = "#88c0d0"  # 信息（青色）
+progress_bar       = "#5e81ac"  # 进度条（蓝色）
+
+[input]
+border             = "#81a1c1"  # 输入框边框（浅蓝）
+title              = "#d8dee9"  # 输入框标题（浅灰蓝）
+value              = "#eceff4"  # 输入值（白色）
+selected           = "#88c0d0"  # 选中（青色）
+
+[selection]
+normal             = "#3b4252"  # 选择区背景（中灰蓝）
+hovered            = "#434c5e"  # 选择区悬停（深灰蓝）
+border             = "#4c566a"  # 选择区边框（灰色）
+
+[tasks]
+border             = "#3b4252"  # 任务边框（中灰蓝）
+title              = "#d8dee9"  # 任务标题（浅灰蓝）
+hovered            = "#4c566a"  # 任务悬停（灰色）
+
+[preview]
+border             = "#3b4252"  # 预览边框（中灰蓝）
+hovered            = "#4c566a"  # 预览悬停（灰色）
+
+[completion]
+normal             = "#4c566a"  # 补全项（灰色）
+selected           = "#5e81ac"  # 选中补全项（蓝色）
+hovered            = "#434c5e"  # 补全悬停（深灰蓝）

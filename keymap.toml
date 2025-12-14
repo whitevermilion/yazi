@@ -1,0 +1,24 @@
+[mgr]
+prepend_keymap = [
+    { on = "M", run = "plugins mount"},
+    # default
+    # j arrow next
+    # k arrow prev
+    # h leave
+    # l enter
+
+    # n find_arrow
+    # e 无
+    # i 无
+    # o open
+
+    # === Colemak 导航 ===
+     { on = "n", run = "arrow next", desc = "向下移动" },
+     { on = "e", run = "arrow prev", desc = "向上移动" },
+     { on = "i", run = "enter", desc = "进入目录" },
+    
+    # === 禁用 QWERTY 默认键位 ===
+     { on = "j", run = "noop" },
+     { on = "k", run = "noop" },
+     { on = "l", run = "noop" },
+]
