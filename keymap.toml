@@ -1,5 +1,20 @@
 [mgr]
 prepend_keymap = [
+    # ===============
+    # 目录
+    # =========
+
+  { on = [ "g", "h" ], run = "cd ~", desc = "跳转到主目录" },
+  { on = [ "g", "d" ], run = "cd ~/Downloads", desc = "跳转到下载目录" },
+  { on = [ "g", "p" ], run = "cd ~/Pictures", desc = "跳转到图片目录" },
+  { on = [ "g", "m" ], run = "cd ~/Music", desc = "跳转到音乐目录" },
+  { on = [ "g", "w" ], run = "cd ~/Documents", desc = "跳转到文档目录" },
+  { on = [ "g", "v" ], run = "cd ~/Code", desc = "跳转到代码目录" },
+  { on = [ "g", "t" ], run = "cd ~/Templates", desc = "跳转到模板目录" },
+  { on = [ "g", "c" ], run = "cd ~/.config", desc = "跳转到配置目录"},
+  { on = [ "g", "<Space>" ], run = "cd --interactive", desc = "交互式目录跳转" },
+  { on = [ "g", "f" ],       run = "follow",           desc = "跟随符号链接" },
+  
     { on = "M", run = "plugins mount"},
     # default
 
